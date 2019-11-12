@@ -1,0 +1,27 @@
+# Welcome to the iutest wiki!
+
+## What is iutest
+
+
+
+## for iutest developer
+
+### How to create new release
+
+1. Update version ([iutest_ver.h](), [Doxyfile](), [iutest.nuspec]())
+1. Check ci status
+  1. If there is a failure, correct it so that the test passes.
+1. Create new tag, git tag -a vX.XX.X -m 'version X.XX.X'
+1. Create github release
+  1. Title: "version X.XX.X"
+  1. Describe the release: copy from CHANGED.md
+1. Create OSDN release
+  1. package build status: [![Build status](https://ci.appveyor.com/api/projects/status/rhaed70ti36hcw39?svg=true)](https://ci.appveyor.com/project/srz-zumix/iutest-k0od5)
+  1. local
+  1. cd ./.ci/osdn
+  1. bundle install
+  1. osdn login
+  1. sh release.sh vX.XX.X
+  1. 
+1. Deploy NuGet
+  1. [![Build status](https://ci.appveyor.com/api/projects/status/dcbk0f1ksgbdfbkm?svg=true)](https://ci.appveyor.com/project/srz-zumix/iutest-qu79a)
