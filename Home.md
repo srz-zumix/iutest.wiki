@@ -8,7 +8,7 @@
 
 ### How to create new release
 
-1. Update version ([iutest_ver.h](https://github.com/srz-zumix/iutest/blob/master/include/iutest_ver.hpp), [Doxyfile](https://github.com/srz-zumix/iutest/blob/master/docs/Doxyfile), [iutest.nuspec](https://github.com/srz-zumix/iutest/blob/master/projects/nuget/iutest.nuspec))
+1. Update version ([iutest_ver.hpp](https://github.com/srz-zumix/iutest/blob/master/include/iutest_ver.hpp), [Doxyfile](https://github.com/srz-zumix/iutest/blob/master/docs/Doxyfile), [iutest.nuspec](https://github.com/srz-zumix/iutest/blob/master/projects/nuget/iutest.nuspec))
 1. Check ci status
    1. If there is a failure, correct it so that the test passes.
 1. Create new tag, git tag -a vX.XX.X -m 'version X.XX.X'
