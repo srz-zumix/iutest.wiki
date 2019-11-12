@@ -17,7 +17,7 @@
    1. Describe the release: copy from CHANGED.md
 1. Create OSDN release
    1. package build status: [![Build status](https://ci.appveyor.com/api/projects/status/rhaed70ti36hcw39?svg=true)](https://ci.appveyor.com/project/srz-zumix/iutest-k0od5)
-   1. local
+   1. move local workspace
    1. cd ./.ci/osdn
    1. bundle install
    1. osdn login
