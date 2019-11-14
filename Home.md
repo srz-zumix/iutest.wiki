@@ -22,7 +22,7 @@
    1. cd ./.ci/osdn
    1. bundle install
    1. osdn login
-   1. sh release.sh vX.XX.X  
+   1. ./release.sh vX.XX.X  
       ```
       v1.17.0
       [INFO] Save variables to .osdn.vars
